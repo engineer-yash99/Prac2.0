@@ -1,0 +1,1326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Dev Guide | About</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css">
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+            --success-color: #2ecc71;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            padding-top: 76px;
+            background-color: #f8f9fa;
+        }
+        
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.5rem;
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(44, 62, 80, 0.9), rgba(44, 62, 80, 0.8)), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect fill="%232c3e50" width="100" height="100"/><path fill="%233498db" d="M0,0L50,50L100,0V100H0Z"/></svg>');
+            background-size: cover;
+            color: white;
+            padding: 80px 0;
+            margin-bottom: 50px;
+        }
+        
+        .card {
+            border: none;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            margin-bottom: 30px;
+            height: 100%;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .card-header {
+            background-color: var(--primary-color);
+            color: white;
+            font-weight: 600;
+        }
+        
+        .impact-card {
+            border-top: 4px solid var(--secondary-color);
+        }
+        
+        .business-card {
+            border-top: 4px solid #2ecc71;
+        }
+        
+        .social-card {
+            border-top: 4px solid #e74c3c;
+        }
+        
+        .education-card {
+            border-top: 4px solid #f39c12;
+        }
+        
+        .footer {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 30px 0;
+            margin-top: 50px;
+        }
+        
+        .page-title {
+            color: var(--primary-color);
+            border-bottom: 3px solid var(--secondary-color);
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        
+        .nav-link.active {
+            background-color: var(--secondary-color) !important;
+            color: white !important;
+            border-radius: 5px;
+        }
+        
+        .btn-primary {
+            background-color: var(--secondary-color);
+            border-color: var(--secondary-color);
+        }
+        
+        .btn-primary:hover {
+            background-color: #2980b9;
+            border-color: #2980b9;
+        }
+        
+        .stat-card {
+            text-align: center;
+            padding: 20px;
+            border-radius: 10px;
+            background-color: white;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 20px;
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--secondary-color);
+            margin-bottom: 5px;
+        }
+        
+        .stat-label {
+            font-size: 1rem;
+            color: #666;
+        }
+        
+        .industry-icon {
+            font-size: 2rem;
+            color: var(--secondary-color);
+            margin-bottom: 15px;
+        }
+        
+        .timeline {
+            position: relative;
+            padding-left: 30px;
+            margin: 30px 0;
+        }
+        
+        .timeline:before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background-color: var(--secondary-color);
+        }
+        
+        .timeline-item {
+            position: relative;
+            margin-bottom: 30px;
+        }
+        
+        .timeline-item:before {
+            content: '';
+            position: absolute;
+            left: -36px;
+            top: 5px;
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background-color: var(--secondary-color);
+            border: 3px solid white;
+            box-shadow: 0 0 0 3px var(--secondary-color);
+        }
+        
+        .timeline-date {
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+        
+        .testimonial-card {
+            border-left: 4px solid var(--secondary-color);
+            padding-left: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-top: 15px;
+        }
+        
+        .author-title {
+            font-size: 0.9rem;
+            color: #666;
+        }
+        
+        .modal-header {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        .modal-icon {
+            font-size: 3rem;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-code-slash me-2"></i>Web Dev Guide
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="languages.html">Languages</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="resources.html">Resources</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <div class="container" id="pageContent">
+        <!-- Hero Section -->
+        <div class="hero-section rounded">
+            <div class="container text-center">
+                <h1 class="display-4 fw-bold">Web Development in the Real World</h1>
+                <p class="lead">How coding shapes our daily lives, businesses, and society</p>
+                <div class="mt-4">
+                    <button class="btn btn-light btn-lg me-3" data-bs-toggle="modal" data-bs-target="#videoModal">
+                        <i class="bi bi-play-circle me-2"></i>Watch Introduction
+                    </button>
+                    <a href="#impact" class="btn btn-outline-light btn-lg">
+                        <i class="bi bi-arrow-down-circle me-2"></i>Explore Impact
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Real World Impact Section -->
+        <div class="row mb-5" id="impact">
+            <div class="col-lg-12">
+                <h2 class="page-title">Real World Impact of Web Development</h2>
+                <div class="card">
+                    <div class="card-body">
+                        <p class="card-text lead mb-4">Web development is no longer just about creating websites. It's about building digital experiences that transform how we live, work, communicate, and do business in the 21st century.</p>
+                        
+                        <div class="row mt-4">
+                            <div class="col-md-6">
+                                <div class="card h-100 impact-card">
+                                    <div class="card-header">
+                                        <i class="bi bi-globe me-2"></i>Global Connectivity
+                                    </div>
+                                    <div class="card-body">
+                                        <p>Web development has created a globally connected world where distance is no longer a barrier. Through websites and web applications, we can:</p>
+                                        <ul>
+                                            <li>Connect with friends and family across continents</li>
+                                            <li>Collaborate with international colleagues in real-time</li>
+                                            <li>Access information from anywhere in the world</li>
+                                            <li>Build global communities around shared interests</li>
+                                        </ul>
+                                        <button class="btn btn-sm btn-outline-primary mt-2" onclick="showExample('connectivity')">
+                                            <i class="bi bi-eye me-1"></i>See Example
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card h-100 business-card">
+                                    <div class="card-header">
+                                        <i class="bi bi-briefcase me-2"></i>Business Transformation
+                                    </div>
+                                    <div class="card-body">
+                                        <p>Web technologies have revolutionized how businesses operate:</p>
+                                        <ul>
+                                            <li>E-commerce platforms enabling 24/7 global sales</li>
+                                            <li>Digital marketing reaching targeted audiences</li>
+                                            <li>Cloud-based tools for remote work and collaboration</li>
+                                            <li>Customer relationship management through web apps</li>
+                                            <li>Data analytics for informed business decisions</li>
+                                        </ul>
+                                        <button class="btn btn-sm btn-outline-success mt-2" onclick="showExample('business')">
+                                            <i class="bi bi-graph-up me-1"></i>View Statistics
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Statistics Section -->
+        <div class="row mb-5">
+            <div class="col-lg-12">
+                <h2 class="page-title">Web Development by the Numbers</h2>
+            </div>
+            
+            <div class="col-md-6 col-lg-3">
+                <div class="stat-card">
+                    <div class="stat-number">5.3B</div>
+                    <div class="stat-label">Internet Users Worldwide</div>
+                    <p class="small mt-2">That's 66% of the global population who access the web daily</p>
+                    <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#statModal1">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-3">
+                <div class="stat-card">
+                    <div class="stat-number">1.8B</div>
+                    <div class="stat-label">Websites Online</div>
+                    <p class="small mt-2">Each requiring development, maintenance, and updates</p>
+                    <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#statModal2">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-3">
+                <div class="stat-card">
+                    <div class="stat-number">23%</div>
+                    <div class="stat-label">Job Growth by 2031</div>
+                    <p class="small mt-2">Web developer jobs growing much faster than average</p>
+                    <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#statModal3">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-3">
+                <div class="stat-card">
+                    <div class="stat-number">$6.3T</div>
+                    <div class="stat-label">E-commerce Sales in 2023</div>
+                    <p class="small mt-2">Powered by web development technologies</p>
+                    <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#statModal4">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Industry Applications -->
+        <div class="row mb-5">
+            <div class="col-lg-12">
+                <h2 class="page-title">Web Development Across Industries</h2>
+                <p class="text-muted mb-4">Click on any industry card to see specific technologies used</p>
+            </div>
+            
+            <div class="col-md-4">
+                <div class="card h-100 text-center industry-card" data-industry="healthcare">
+                    <div class="card-body">
+                        <i class="bi bi-heart-pulse industry-icon"></i>
+                        <h5 class="card-title">Healthcare</h5>
+                        <p class="card-text">Telemedicine platforms, patient portals, medical record systems, health tracking apps, and medical research databases.</p>
+                        <div class="mt-3">
+                            <span class="badge bg-primary me-1">Patient Portals</span>
+                            <span class="badge bg-primary me-1">Telehealth</span>
+                            <span class="badge bg-primary">EHR Systems</span>
+                        </div>
+                        <button class="btn btn-outline-primary mt-3" onclick="showIndustryDetails('healthcare')">
+                            View Technologies
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4">
+                <div class="card h-100 text-center industry-card" data-industry="retail">
+                    <div class="card-body">
+                        <i class="bi bi-cart-check industry-icon"></i>
+                        <h5 class="card-title">Retail & E-commerce</h5>
+                        <p class="card-text">Online stores, inventory management systems, payment gateways, customer review platforms, and personalized shopping experiences.</p>
+                        <div class="mt-3">
+                            <span class="badge bg-success me-1">E-commerce</span>
+                            <span class="badge bg-success me-1">Payment Systems</span>
+                            <span class="badge bg-success">Inventory</span>
+                        </div>
+                        <button class="btn btn-outline-success mt-3" onclick="showIndustryDetails('retail')">
+                            View Technologies
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4">
+                <div class="card h-100 text-center industry-card" data-industry="finance">
+                    <div class="card-body">
+                        <i class="bi bi-bank industry-icon"></i>
+                        <h5 class="card-title">Finance & Banking</h5>
+                        <p class="card-text">Online banking platforms, investment apps, fintech solutions, cryptocurrency exchanges, and financial planning tools.</p>
+                        <div class="mt-3">
+                            <span class="badge bg-warning me-1 text-dark">Online Banking</span>
+                            <span class="badge bg-warning me-1 text-dark">FinTech</span>
+                            <span class="badge bg-warning text-dark">Crypto</span>
+                        </div>
+                        <button class="btn btn-outline-warning mt-3" onclick="showIndustryDetails('finance')">
+                            View Technologies
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Evolution Timeline -->
+        <div class="row mb-5">
+            <div class="col-lg-12">
+                <h2 class="page-title">Evolution of Web Development</h2>
+                <div class="card">
+                    <div class="card-body">
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-date">1990s</div>
+                                <h5>The Static Web</h5>
+                                <p>Basic HTML pages, limited interactivity, slow dial-up connections. Websites were essentially digital brochures.</p>
+                                <button class="btn btn-sm btn-outline-secondary" onclick="showEraDetails('1990s')">
+                                    View Technologies
+                                </button>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-date">2000s</div>
+                                <h5>The Dynamic Web</h5>
+                                <p>Introduction of CSS, JavaScript, and server-side languages like PHP. Emergence of web applications and e-commerce.</p>
+                                <button class="btn btn-sm btn-outline-secondary" onclick="showEraDetails('2000s')">
+                                    View Technologies
+                                </button>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-date">2010s</div>
+                                <h5>The Social & Mobile Web</h5>
+                                <p>Responsive design, social media integration, rich web applications, and the rise of frontend frameworks like React and Angular.</p>
+                                <button class="btn btn-sm btn-outline-secondary" onclick="showEraDetails('2010s')">
+                                    View Technologies
+                                </button>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-date">2020s</div>
+                                <h5>The Intelligent Web</h5>
+                                <p>AI integration, progressive web apps (PWAs), voice interfaces, WebAssembly, and immersive experiences with WebGL and AR/VR.</p>
+                                <button class="btn btn-sm btn-outline-secondary" onclick="showEraDetails('2020s')">
+                                    View Technologies
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Career Impact -->
+        <div class="row mb-5">
+            <div class="col-lg-12">
+                <h2 class="page-title">Career Opportunities in Web Development</h2>
+            </div>
+            
+            <div class="col-md-6">
+                <div class="card h-100">
+                    <div class="card-header">
+                        <i class="bi bi-person-badge me-2"></i>In-Demand Roles
+                    </div>
+                    <div class="card-body">
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                Frontend Developer
+                                <span class="badge bg-primary rounded-pill">High Demand</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                Backend Developer
+                                <span class="badge bg-primary rounded-pill">High Demand</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                Full Stack Developer
+                                <span class="badge bg-primary rounded-pill">Very High Demand</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                UX/UI Designer
+                                <span class="badge bg-success rounded-pill">Growing</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                DevOps Engineer
+                                <span class="badge bg-success rounded-pill">Growing</span>
+                            </li>
+                        </ul>
+                        <button class="btn btn-primary w-100 mt-3" onclick="showCareerModal()">
+                            <i class="bi bi-info-circle me-2"></i>Learn About Each Role
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6">
+                <div class="card h-100">
+                    <div class="card-header">
+                        <i class="bi bi-graph-up me-2"></i>Skills That Pay
+                    </div>
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <h6>JavaScript <span class="float-end">$110,000</span></h6>
+                            <div class="progress" style="height: 10px;">
+                                <div class="progress-bar bg-primary" style="width: 95%"></div>
+                            </div>
+                            <button class="btn btn-sm btn-link p-0 mt-1" onclick="showSkillDetails('javascript')">Learn more</button>
+                        </div>
+                        <div class="mb-3">
+                            <h6>Python <span class="float-end">$120,000</span></h6>
+                            <div class="progress" style="height: 10px;">
+                                <div class="progress-bar bg-success" style="width: 90%"></div>
+                            </div>
+                            <button class="btn btn-sm btn-link p-0 mt-1" onclick="showSkillDetails('python')">Learn more</button>
+                        </div>
+                        <div class="mb-3">
+                            <h6>React/Angular <span class="float-end">$115,000</span></h6>
+                            <div class="progress" style="height: 10px;">
+                                <div class="progress-bar bg-warning" style="width: 85%"></div>
+                            </div>
+                            <button class="btn btn-sm btn-link p-0 mt-1" onclick="showSkillDetails('react')">Learn more</button>
+                        </div>
+                        <div class="mb-3">
+                            <h6>Cloud (AWS/Azure) <span class="float-end">$130,000</span></h6>
+                            <div class="progress" style="height: 10px;">
+                                <div class="progress-bar bg-danger" style="width: 80%"></div>
+                            </div>
+                            <button class="btn btn-sm btn-link p-0 mt-1" onclick="showSkillDetails('cloud')">Learn more</button>
+                        </div>
+                        <p class="small text-muted mt-3">*Average annual salaries in the United States</p>
+                        <button class="btn btn-outline-secondary w-100" onclick="showSalaryComparison()">
+                            Compare All Skills
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Testimonials -->
+        <div class="row mb-5">
+            <div class="col-lg-12">
+                <h2 class="page-title">Real World Impact Stories</h2>
+                <p class="text-muted mb-4">Click on any story to read more about their journey</p>
+            </div>
+            
+            <div class="col-md-4">
+                <div class="testimonial-card clickable" onclick="showFullStory(1)">
+                    <p class="fst-italic">"Learning web development completely changed my career trajectory. I went from working retail to building e-commerce platforms for major brands. The ability to create solutions that impact millions of users is incredibly rewarding."</p>
+                    <div class="testimonial-author">Sarah Chen</div>
+                    <div class="author-title">Senior Full Stack Developer, TechCorp</div>
+                    <div class="text-primary small mt-2">Click to read full story →</div>
+                </div>
+            </div>
+            
+            <div class="col-md-4">
+                <div class="testimonial-card clickable" onclick="showFullStory(2)">
+                    <p class="fst-italic">"Our small family business was struggling until we invested in a proper website. Now we ship products nationwide and have tripled our revenue. Web development isn't just for tech companies—it's essential for every business today."</p>
+                    <div class="testimonial-author">Marcus Johnson</div>
+                    <div class="author-title">Owner, Heritage Crafts Co.</div>
+                    <div class="text-primary small mt-2">Click to read full story →</div>
+                </div>
+            </div>
+            
+            <div class="col-md-4">
+                <div class="testimonial-card clickable" onclick="showFullStory(3)">
+                    <p class="fst-italic">"The healthcare app I helped develop connects rural patients with specialists in cities. Seeing how web technology bridges the healthcare gap in underserved communities gives my work real purpose beyond just writing code."</p>
+                    <div class="testimonial-author">Dr. Anika Patel</div>
+                    <div class="author-title">Medical Software Developer</div>
+                    <div class="text-primary small mt-2">Click to read full story →</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="row mb-5">
+            <div class="col-lg-12 text-center">
+                <div class="card bg-light">
+                    <div class="card-body py-5">
+                        <h3 class="card-title mb-4">Ready to Make Your Impact?</h3>
+                        <p class="card-text mb-4">Web development skills open doors to creating real-world solutions, whether you're building the next big startup or improving your local community.</p>
+                        <a href="resources.html" class="btn btn-primary btn-lg me-3">
+                            <i class="bi bi-book me-2"></i>Start Learning
+                        </a>
+                        <a href="languages.html" class="btn btn-outline-primary btn-lg me-3">
+                            <i class="bi bi-code-slash me-2"></i>Explore Technologies
+                        </a>
+                        <button class="btn btn-success btn-lg" onclick="showLearningPath()">
+                            <i class="bi bi-map me-2"></i>View Learning Path
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5><i class="bi bi-code-slash me-2"></i>Web Dev Guide</h5>
+                    <p>A comprehensive resource for learning about web development and the technologies that power the web.</p>
+                </div>
+                <div class="col-md-3">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white">Home</a></li>
+                        <li><a href="languages.html" class="text-white">Languages</a></li>
+                        <li><a href="about.html" class="text-white">About</a></li>
+                        <li><a href="resources.html" class="text-white">Resources</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Connect</h5>
+                    <ul class="list-unstyled">
+                        <li><button class="btn btn-link text-white p-0 text-start" onclick="showSocialModal('github')"><i class="bi bi-github me-2"></i>GitHub</button></li>
+                        <li><button class="btn btn-link text-white p-0 text-start" onclick="showSocialModal('twitter')"><i class="bi bi-twitter me-2"></i>Twitter</button></li>
+                        <li><button class="btn btn-link text-white p-0 text-start" onclick="showSocialModal('linkedin')"><i class="bi bi-linkedin me-2"></i>LinkedIn</button></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="mt-4 mb-4" style="background-color: rgba(255,255,255,0.1);">
+            <div class="text-center">
+                <p>&copy; 2023 Web Dev Guide. All rights reserved.</p>
+                <button class="btn btn-outline-light btn-sm" onclick="showContactModal()">
+                    <i class="bi bi-envelope me-1"></i>Contact Us
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- All Modals -->
+    
+    <!-- Video Introduction Modal -->
+    <div class="modal fade" id="videoModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Web Development Impact Video</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <div class="modal-icon">
+                        <i class="bi bi-play-circle-fill"></i>
+                    </div>
+                    <h4>How Web Development Shapes Our World</h4>
+                    <p class="mb-4">This video demonstrates the real-world impact of web development across different industries and communities.</p>
+                    <div class="ratio ratio-16x9">
+                        <div class="bg-secondary d-flex align-items-center justify-content-center rounded" style="background: linear-gradient(135deg, #2c3e50, #3498db);">
+                            <div class="text-white text-center p-5">
+                                <i class="bi bi-play-circle" style="font-size: 4rem;"></i>
+                                <h4 class="mt-3">Video Preview</h4>
+                                <p>Video would play here showing real-world examples</p>
+                                <button class="btn btn-light mt-3" onclick="playDemoVideo()">
+                                    <i class="bi bi-play-fill me-2"></i>Play Demo
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <p><strong>Topics Covered:</strong></p>
+                        <div class="d-flex flex-wrap gap-2 justify-content-center">
+                            <span class="badge bg-primary">Business Impact</span>
+                            <span class="badge bg-primary">Healthcare Solutions</span>
+                            <span class="badge bg-primary">Education Access</span>
+                            <span class="badge bg-primary">Community Building</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <a href="resources.html#videos" class="btn btn-primary">View All Videos</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Statistics Modals -->
+    <div class="modal fade" id="statModal1" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Internet Users Worldwide</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <h4>5.3 Billion Users</h4>
+                    <p>This represents approximately 66% of the global population who have access to and use the internet regularly.</p>
+                    <ul>
+                        <li><strong>Growth:</strong> Internet users have grown by 1.8 billion since 2018</li>
+                        <li><strong>Mobile First:</strong> 92% of users access the internet via mobile devices</li>
+                        <li><strong>Regional Distribution:</strong> Asia has the highest number of users (2.8B), followed by Europe (727M)</li>
+                    </ul>
+                    <p class="mb-0"><strong>Implication for Developers:</strong> This massive user base creates enormous opportunities for web applications that can serve diverse global audiences.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="modal fade" id="statModal2" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Websites Online</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <h4>1.8 Billion Websites</h4>
+                    <p>There are approximately 1.8 billion websites on the internet, though only about 200 million are active.</p>
+                    <ul>
+                        <li><strong>Daily Growth:</strong> 547,200 new websites are created every day</li>
+                        <li><strong>Content Management:</strong> 64% of websites use a CMS (WordPress powers 43% of all websites)</li>
+                        <li><strong>E-commerce:</strong> Over 20 million e-commerce sites exist globally</li>
+                    </ul>
+                    <p class="mb-0"><strong>Implication for Developers:</strong> Constant demand for website creation, maintenance, and optimization across all industries.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="modal fade" id="statModal3" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Job Growth Projection</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <h4>23% Growth by 2031</h4>
+                    <p>Web developer jobs are projected to grow 23% from 2021 to 2031, much faster than the average for all occupations.</p>
+                    <ul>
+                        <li><strong>Annual Openings:</strong> About 21,800 openings for web developers are projected each year</li>
+                        <li><strong>Median Pay:</strong> $78,300 per year (as of 2021)</li>
+                        <li><strong>Remote Work:</strong> 37% of web developers work remotely full-time</li>
+                        <li><strong>Freelance Opportunities:</strong> 16% of web developers are self-employed</li>
+                    </ul>
+                    <p class="mb-0"><strong>Implication:</strong> Strong job security and diverse career paths in an ever-growing field.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="modal fade" id="statModal4" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">E-commerce Sales</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <h4>$6.3 Trillion in Sales</h4>
+                    <p>Global e-commerce sales reached $6.3 trillion in 2023 and are expected to grow to over $8 trillion by 2026.</p>
+                    <ul>
+                        <li><strong>Market Share:</strong> E-commerce represents 22% of total retail sales</li>
+                        <li><strong>Growth Rate:</strong> 10% year-over-year growth</li>
+                        <li><strong>Mobile Commerce:</strong> 73% of e-commerce sales occur on mobile devices</li>
+                        <li><strong>Cross-border:</strong> 22% of e-commerce is cross-border</li>
+                    </ul>
+                    <p class="mb-0"><strong>Implication for Developers:</strong> Massive demand for e-commerce platforms, payment systems, and shopping experiences.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Industry Details Modal -->
+    <div class="modal fade" id="industryModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="industryModalTitle">Industry Technologies</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div id="industryModalContent">
+                        <!-- Content will be filled by JavaScript -->
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+                    <a href="languages.html" class="btn btn-outline-primary">Learn Languages</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Era Details Modal -->
+    <div class="modal fade" id="eraModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="eraModalTitle">Web Development Era</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div id="eraModalContent">
+                        <!-- Content will be filled by JavaScript -->
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Story Modal -->
+    <div class="modal fade" id="storyModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="storyModalTitle">Success Story</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div id="storyModalContent">
+                        <!-- Content will be filled by JavaScript -->
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Contact Modal -->
+    <div class="modal fade" id="contactModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Contact Web Dev Guide</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Have questions about web development or suggestions for our guide? Get in touch!</p>
+                    <div class="mb-3">
+                        <label for="contactName" class="form-label">Name</label>
+                        <input type="text" class="form-control" id="contactName" placeholder="Your name">
+                    </div>
+                    <div class="mb-3">
+                        <label for="contactEmail" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="contactEmail" placeholder="your.email@example.com">
+                    </div>
+                    <div class="mb-3">
+                        <label for="contactMessage" class="form-label">Message</label>
+                        <textarea class="form-control" id="contactMessage" rows="4" placeholder="Your message or question..."></textarea>
+                    </div>
+                    <div class="alert alert-info">
+                        <i class="bi bi-info-circle me-2"></i>
+                        This is a demonstration form. In a real website, this would connect to a backend service.
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn btn-primary" onclick="submitContactForm()">Send Message</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript for Interactive Features -->
+    <script>
+        // Handle active navigation
+        document.addEventListener('DOMContentLoaded', function() {
+            const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            navLinks.forEach(link => {
+                if (link.getAttribute('href') === currentPage) {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
+            });
+            
+            // Add click effects to testimonial cards
+            const testimonialCards = document.querySelectorAll('.testimonial-card.clickable');
+            testimonialCards.forEach(card => {
+                card.style.cursor = 'pointer';
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-5px)';
+                    this.style.boxShadow = '0 10px 20px rgba(0,0,0,0.1)';
+                });
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                    this.style.boxShadow = 'none';
+                });
+            });
+        });
+        
+        // Industry details function
+        function showIndustryDetails(industry) {
+            const modal = new bootstrap.Modal(document.getElementById('industryModal'));
+            const title = document.getElementById('industryModalTitle');
+            const content = document.getElementById('industryModalContent');
+            
+            const industries = {
+                healthcare: {
+                    title: 'Healthcare Technologies',
+                    content: `
+                        <h5>Key Web Technologies in Healthcare</h5>
+                        <ul>
+                            <li><strong>Electronic Health Records (EHR):</strong> Built with React, Angular, Vue.js frontends and Node.js, Python, Java backends</li>
+                            <li><strong>Telemedicine Platforms:</strong> WebRTC for video calls, WebSockets for real-time communication, React Native for mobile apps</li>
+                            <li><strong>Health Tracking Apps:</strong> REST APIs, GraphQL, PWA (Progressive Web App) technologies</li>
+                            <li><strong>Medical Research Databases:</strong> PostgreSQL, MongoDB, with Python Flask/Django or Node.js Express backends</li>
+                            <li><strong>HIPAA Compliance:</strong> Encryption technologies, secure authentication (OAuth 2.0, JWT)</li>
+                        </ul>
+                        <div class="alert alert-info mt-3">
+                            <i class="bi bi-lightbulb me-2"></i>
+                            <strong>Career Opportunity:</strong> Healthcare tech is one of the fastest-growing sectors with high demand for developers who understand both technology and compliance requirements.
+                        </div>
+                    `
+                },
+                retail: {
+                    title: 'Retail & E-commerce Technologies',
+                    content: `
+                        <h5>Key Web Technologies in Retail</h5>
+                        <ul>
+                            <li><strong>E-commerce Platforms:</strong> Shopify (Liquid), Magento (PHP), WooCommerce (WordPress/PHP), custom solutions with React/Vue</li>
+                            <li><strong>Payment Systems:</strong> Stripe, PayPal APIs, cryptocurrency payment gateways</li>
+                            <li><strong>Inventory Management:</strong> Real-time databases (Firebase), WebSockets for stock updates</li>
+                            <li><strong>Personalization Engines:</strong> Machine learning APIs, recommendation algorithms, user behavior tracking</li>
+                            <li><strong>Mobile Shopping:</strong> Progressive Web Apps (PWAs), React Native, Flutter for cross-platform apps</li>
+                        </ul>
+                        <div class="alert alert-success mt-3">
+                            <i class="bi bi-cart-check me-2"></i>
+                            <strong>Market Size:</strong> Global e-commerce reached $6.3 trillion in 2023, creating enormous demand for skilled developers.
+                        </div>
+                    `
+                },
+                finance: {
+                    title: 'Finance & Banking Technologies',
+                    content: `
+                        <h5>Key Web Technologies in Finance</h5>
+                        <ul>
+                            <li><strong>Online Banking:</strong> React/Angular for interfaces, Java Spring or .NET for secure backends</li>
+                            <li><strong>FinTech Solutions:</strong> Blockchain technologies, smart contracts (Solidity), cryptocurrency APIs</li>
+                            <li><strong>Trading Platforms:</strong> Real-time data with WebSockets, complex charts with D3.js, WebGL</li>
+                            <li><strong>Financial APIs:</strong> Plaid for bank connections, various stock market and cryptocurrency APIs</li>
+                            <li><strong>Security:</strong> Multi-factor authentication, biometric login, end-to-end encryption</li>
+                        </ul>
+                        <div class="alert alert-warning mt-3">
+                            <i class="bi bi-shield-check me-2"></i>
+                            <strong>Security First:</strong> Financial applications require the highest security standards, making security expertise particularly valuable in this sector.
+                        </div>
+                    `
+                }
+            };
+            
+            title.textContent = industries[industry].title;
+            content.innerHTML = industries[industry].content;
+            modal.show();
+        }
+        
+        // Era details function
+        function showEraDetails(era) {
+            const modal = new bootstrap.Modal(document.getElementById('eraModal'));
+            const title = document.getElementById('eraModalTitle');
+            const content = document.getElementById('eraModalContent');
+            
+            const eras = {
+                '1990s': {
+                    title: '1990s - The Static Web Era',
+                    content: `
+                        <h5>Technologies Used:</h5>
+                        <ul>
+                            <li><strong>HTML 1.0-4.0:</strong> Basic markup for structure</li>
+                            <li><strong>Early CSS:</strong> Limited styling capabilities</li>
+                            <li><strong>Dial-up Internet:</strong> 56K modems, slow loading times</li>
+                            <li><strong>Basic JavaScript:</strong> Simple form validation and alerts</li>
+                            <li><strong>Frames & Tables:</strong> Primary layout techniques</li>
+                        </ul>
+                        <h5 class="mt-3">Notable Websites:</h5>
+                        <p>Amazon (1995), Google (1998), eBay (1995) - all started as simple HTML pages</p>
+                        <p class="mb-0"><strong>Key Limitation:</strong> Mostly static content, limited user interaction</p>
+                    `
+                },
+                '2000s': {
+                    title: '2000s - The Dynamic Web Era',
+                    content: `
+                        <h5>Technologies Introduced:</h5>
+                        <ul>
+                            <li><strong>AJAX:</strong> Enabled dynamic content without page reloads</li>
+                            <li><strong>PHP, ASP.NET, Ruby on Rails:</strong> Server-side frameworks</li>
+                            <li><strong>jQuery:</strong> Simplified JavaScript and DOM manipulation</li>
+                            <li><strong>CSS3:</strong> Advanced styling, animations, transitions</li>
+                            <li><strong>Web 2.0:</strong> User-generated content, social media</li>
+                        </ul>
+                        <h5 class="mt-3">Notable Developments:</h5>
+                        <p>YouTube (2005), Facebook (2004), WordPress (2003) - dynamic, user-focused platforms</p>
+                        <p class="mb-0"><strong>Key Advancement:</strong> Interactive applications, user participation</p>
+                    `
+                },
+                '2010s': {
+                    title: '2010s - The Social & Mobile Web Era',
+                    content: `
+                        <h5>Technologies Revolutionized:</h5>
+                        <ul>
+                            <li><strong>Responsive Design:</strong> CSS Media Queries, mobile-first approach</li>
+                            <li><strong>JavaScript Frameworks:</strong> React (2013), Angular (2010), Vue.js (2014)</li>
+                            <li><strong>APIs Everywhere:</strong> REST APIs, GraphQL (2015)</li>
+                            <li><strong>Single Page Applications (SPAs):</strong> Fast, app-like experiences</li>
+                            <li><strong>Progressive Web Apps (PWAs):</strong> 2015 onward</li>
+                        </ul>
+                        <h5 class="mt-3">Notable Trends:</h5>
+                        <p>Instagram (2010), Snapchat (2011), Progressive Web Apps</p>
+                        <p class="mb-0"><strong>Key Feature:</strong> Mobile optimization, rich interactive experiences</p>
+                    `
+                },
+                '2020s': {
+                    title: '2020s - The Intelligent Web Era',
+                    content: `
+                        <h5>Current & Emerging Technologies:</h5>
+                        <ul>
+                            <li><strong>AI Integration:</strong> ChatGPT APIs, machine learning in browsers</li>
+                            <li><strong>WebAssembly:</strong> Near-native performance for complex applications</li>
+                            <li><strong>Voice Interfaces:</strong> Voice search, voice-controlled applications</li>
+                            <li><strong>Immersive Experiences:</strong> WebXR for AR/VR, WebGL for 3D graphics</li>
+                            <li><strong>Edge Computing:</strong> Faster processing closer to users</li>
+                        </ul>
+                        <h5 class="mt-3">Current Trends:</h5>
+                        <p>AI-powered applications, metaverse concepts, decentralized web (Web3)</p>
+                        <p class="mb-0"><strong>Key Direction:</strong> Intelligent, personalized, immersive experiences</p>
+                    `
+                }
+            };
+            
+            title.textContent = eras[era].title;
+            content.innerHTML = eras[era].content;
+            modal.show();
+        }
+        
+        // Show example function
+        function showExample(type) {
+            if (type === 'connectivity') {
+                alert('Example: Video conferencing platforms like Zoom or collaboration tools like Google Docs enable real-time work across continents, all built with web technologies like WebRTC and WebSockets.');
+            } else if (type === 'business') {
+                alert('Statistics: Small businesses with websites earn 40% more revenue than those without. E-commerce sales have grown 300% faster than traditional retail over the past 5 years.');
+            }
+        }
+        
+        // Show career modal
+        function showCareerModal() {
+            const modal = new bootstrap.Modal(document.getElementById('industryModal'));
+            const title = document.getElementById('industryModalTitle');
+            const content = document.getElementById('industryModalContent');
+            
+            title.textContent = 'Web Development Career Roles';
+            content.innerHTML = `
+                <h5>Detailed Role Descriptions</h5>
+                <div class="mb-4">
+                    <h6>Frontend Developer</h6>
+                    <p><strong>Focus:</strong> User interface and experience. Everything users see and interact with.</p>
+                    <p><strong>Key Skills:</strong> HTML, CSS, JavaScript, React/Angular/Vue, responsive design</p>
+                    <p><strong>Average Salary:</strong> $85,000 - $120,000</p>
+                </div>
+                <div class="mb-4">
+                    <h6>Backend Developer</h6>
+                    <p><strong>Focus:</strong> Server, database, and application logic. The "behind the scenes" functionality.</p>
+                    <p><strong>Key Skills:</strong> Node.js, Python, Java, PHP, databases, APIs, server management</p>
+                    <p><strong>Average Salary:</strong> $90,000 - $130,000</p>
+                </div>
+                <div class="mb-4">
+                    <h6>Full Stack Developer</h6>
+                    <p><strong>Focus:</strong> Both frontend and backend development. Can build complete applications.</p>
+                    <p><strong>Key Skills:</strong> Combination of frontend and backend skills, system architecture</p>
+                    <p><strong>Average Salary:</strong> $95,000 - $140,000</p>
+                </div>
+                <div class="alert alert-info">
+                    <i class="bi bi-lightbulb me-2"></i>
+                    <strong>Tip:</strong> Full Stack developers are particularly valuable in startups and small teams where versatility is essential.
+                </div>
+            `;
+            modal.show();
+        }
+        
+        // Show skill details
+        function showSkillDetails(skill) {
+            const details = {
+                javascript: 'JavaScript is the language of the web browser and is essential for interactive websites. With frameworks like React, Angular, and Vue.js, it\'s used for both frontend and backend (Node.js) development.',
+                python: 'Python is popular for backend development, data analysis, machine learning, and automation. Frameworks like Django and Flask make it excellent for web applications.',
+                react: 'React is a JavaScript library for building user interfaces. Created by Facebook, it\'s widely used for single-page applications and mobile apps (React Native).',
+                cloud: 'Cloud platforms like AWS, Azure, and Google Cloud provide infrastructure for hosting, scaling, and managing web applications. Skills in these platforms are highly valuable.'
+            };
+            
+            alert(`${skill.charAt(0).toUpperCase() + skill.slice(1)} Details:\n\n${details[skill]}`);
+        }
+        
+        // Show salary comparison
+        function showSalaryComparison() {
+            const modal = new bootstrap.Modal(document.getElementById('eraModal'));
+            const title = document.getElementById('eraModalTitle');
+            const content = document.getElementById('eraModalContent');
+            
+            title.textContent = 'Web Development Salary Comparison';
+            content.innerHTML = `
+                <h5>Average Annual Salaries (United States)</h5>
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th>Skill/Technology</th>
+                            <th>Entry Level</th>
+                            <th>Mid Career</th>
+                            <th>Senior Level</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>JavaScript</td>
+                            <td>$65,000</td>
+                            <td>$95,000</td>
+                            <td>$130,000+</td>
+                        </tr>
+                        <tr>
+                            <td>Python</td>
+                            <td>$70,000</td>
+                            <td>$110,000</td>
+                            <td>$150,000+</td>
+                        </tr>
+                        <tr>
+                            <td>React</td>
+                            <td>$75,000</td>
+                            <td>$110,000</td>
+                            <td>$140,000+</td>
+                        </tr>
+                        <tr>
+                            <td>Cloud (AWS)</td>
+                            <td>$80,000</td>
+                            <td>$120,000</td>
+                            <td>$160,000+</td>
+                        </tr>
+                        <tr>
+                            <td>Full Stack</td>
+                            <td>$75,000</td>
+                            <td>$115,000</td>
+                            <td>$150,000+</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div class="alert alert-info">
+                    <i class="bi bi-info-circle me-2"></i>
+                    <strong>Note:</strong> Salaries vary by location, company size, and specific industry. Tech hubs like Silicon Valley typically offer 20-30% higher salaries.
+                </div>
+            `;
+            modal.show();
+        }
+        
+        // Show full story
+        function showFullStory(storyId) {
+            const modal = new bootstrap.Modal(document.getElementById('storyModal'));
+            const title = document.getElementById('storyModalTitle');
+            const content = document.getElementById('storyModalContent');
+            
+            const stories = {
+                1: {
+                    title: 'Sarah Chen\'s Journey',
+                    content: `
+                        <h5>From Retail to Senior Developer</h5>
+                        <p>Sarah Chen worked in retail management for 8 years before discovering web development through free online courses. She started with Codecademy's HTML/CSS course, then moved to freeCodeCamp's JavaScript curriculum.</p>
+                        
+                        <h6 class="mt-4">The Turning Point</h6>
+                        <p>"After 6 months of studying every evening after work, I built an e-commerce site for a local artisan market. It was basic, but it worked. That project got me my first freelance client."</p>
+                        
+                        <h6 class="mt-4">Career Progression</h6>
+                        <ul>
+                            <li><strong>Year 1:</strong> Freelance projects while working retail full-time</li>
+                            <li><strong>Year 2:</strong> Junior Developer at a small marketing agency</li>
+                            <li><strong>Year 3:</strong> Full Stack Developer at a tech startup</li>
+                            <li><strong>Year 5:</strong> Senior Developer leading a team of 8 at TechCorp</li>
+                        </ul>
+                        
+                        <h6 class="mt-4">Current Projects</h6>
+                        <p>"I now lead development on an e-commerce platform that serves 2 million users monthly. My team handles everything from the React frontend to the Node.js microservices backend and AWS infrastructure."</p>
+                        
+                        <div class="alert alert-success mt-4">
+                            <i class="bi bi-quote me-2"></i>
+                            "The most rewarding part isn't the salary (which tripled from my retail days), but seeing millions of people use something I helped build. Every line of code has real impact."
+                        </div>
+                    `
+                },
+                2: {
+                    title: 'Marcus Johnson\'s Business Transformation',
+                    content: `
+                        <h5>Heritage Crafts Co.: A Digital Transformation</h5>
+                        <p>Marcus Johnson inherited his family's woodworking business that had been struggling with declining local sales. With only basic computer skills, he decided to learn web development to save the 40-year-old family business.</p>
+                        
+                        <h6 class="mt-4">The Learning Process</h6>
+                        <p>"I knew nothing about websites. I started with YouTube tutorials, then took a Udemy course on web development basics. It took me 4 months to build our first website using WordPress with custom CSS."</p>
+                        
+                        <h6 class="mt-4">Business Impact Timeline</h6>
+                        <ul>
+                            <li><strong>Month 1-3:</strong> Basic informational website with contact form</li>
+                            <li><strong>Month 4-6:</strong> Added e-commerce with WooCommerce, first online sale</li>
+                            <li><strong>Year 1:</strong> 30% of revenue from online sales</li>
+                            <li><strong>Year 2:</strong> Custom React frontend for better user experience</li>
+                            <li><strong>Year 3:</strong> 300% revenue growth, shipping nationwide</li>
+                        </ul>
+                        
+                        <h6 class="mt-4">Current Operations</h6>
+                        <p>"We now have a custom inventory system, automated shipping integration, and a subscription box service. I've even hired two web developers to help maintain and improve our platform as we expand."</p>
+                        
+                        <div class="alert alert-info mt-4">
+                            <i class="bi bi-lightbulb me-2"></i>
+                            "Learning to code saved our family business and allowed us to reach customers across the country. The website isn't just a brochure anymore - it's our primary storefront and marketing channel."
+                        </div>
+                    `
+                },
+                3: {
+                    title: 'Dr. Anika Patel\'s Healthcare Mission',
+                    content: `
+                        <h5>Bridging the Healthcare Gap with Technology</h5>
+                        <p>Dr. Anika Patel worked as a physician in rural clinics where she saw patients struggle to access specialist care. With no technical background but a clear vision, she partnered with developers to create a telemedicine platform.</p>
+                        
+                        <h6 class="mt-4">From Idea to Implementation</h6>
+                        <p>"I started by learning basic HTML/CSS to understand what was possible. Then I took a JavaScript course to better communicate with developers. Within a year, I could read code well enough to contribute meaningfully to technical discussions."</p>
+                        
+                        <h6 class="mt-4">Platform Development</h6>
+                        <ul>
+                            <li><strong>Technology Stack:</strong> React frontend, Node.js/Express backend, PostgreSQL database</li>
+                            <li><strong>Key Features:</strong> HIPAA-compliant video calls, electronic prescriptions, medical record access</li>
+                            <li><strong>Special Challenges:</strong> Ensuring accessibility for elderly patients, offline functionality for areas with poor internet</li>
+                            <li><strong>Current Reach:</strong> 150 clinics, 500+ healthcare providers, 50,000+ patients served</li>
+                        </ul>
+                        
+                        <h6 class="mt-4">Impact Measurement</h6>
+                        <p>"We've reduced average specialist consultation wait times from 3 months to 48 hours. Patient outcomes have improved significantly, especially for chronic conditions requiring regular monitoring."</p>
+                        
+                        <div class="alert alert-primary mt-4">
+                            <i class="bi bi-heart-pulse me-2"></i>
+                            "As a doctor turned developer, I bridge two worlds. Understanding both medicine and technology lets us build solutions that truly meet patient needs while being technically sound."
+                        </div>
+                    `
+                }
+            };
+            
+            title.textContent = stories[storyId].title;
+            content.innerHTML = stories[storyId].content;
+            modal.show();
+        }
+        
+        // Show learning path
+        function showLearningPath() {
+            alert('Learning Path:\n\n1. HTML & CSS (1-2 months)\n2. JavaScript Fundamentals (2-3 months)\n3. Frontend Framework (React/Angular/Vue) (2-3 months)\n4. Backend Development (Node.js/Python) (3-4 months)\n5. Databases & APIs (2 months)\n6. DevOps & Deployment (1-2 months)\n\nTotal: ~12-18 months to become job-ready\n\nCheck the Resources page for detailed learning materials!');
+        }
+        
+        // Play demo video
+        function playDemoVideo() {
+            alert('In a real implementation, this would play a video showing real-world examples of web development impact across different industries and communities.\n\nVideo topics would include:\n- Small business transformation through e-commerce\n- Telemedicine improving healthcare access\n- Educational platforms reaching remote students\n- Community apps connecting neighborhoods');
+        }
+        
+        // Show social modal
+        function showSocialModal(platform) {
+            const platforms = {
+                github: 'GitHub: Explore open-source web development projects and contribute to the community.',
+                twitter: 'Twitter: Follow web development trends, experts, and join conversations about latest technologies.',
+                linkedin: 'LinkedIn: Connect with web development professionals, join groups, and find job opportunities.'
+            };
+            alert(`${platform.charAt(0).toUpperCase() + platform.slice(1)}:\n\n${platforms[platform]}\n\n(In a real website, this would link to the actual social media profiles.)`);
+        }
+        
+        // Show contact modal
+        function showContactModal() {
+            const modal = new bootstrap.Modal(document.getElementById('contactModal'));
+            modal.show();
+        }
+        
+        // Submit contact form
+        function submitContactForm() {
+            const name = document.getElementById('contactName').value;
+            const email = document.getElementById('contactEmail').value;
+            const message = document.getElementById('contactMessage').value;
+            
+            if (!name || !email || !message) {
+                alert('Please fill in all fields before submitting.');
+                return;
+            }
+            
+            alert(`Thank you, ${name}! Your message has been submitted.\n\n(In a real website, this would be sent to a server and the form would be reset.)`);
+            
+            // Reset form
+            document.getElementById('contactName').value = '';
+            document.getElementById('contactEmail').value = '';
+            document.getElementById('contactMessage').value = '';
+            
+            // Close modal
+            const modal = bootstrap.Modal.getInstance(document.getElementById('contactModal'));
+            modal.hide();
+        }
+        
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId !== '#') {
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
